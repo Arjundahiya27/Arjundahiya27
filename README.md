@@ -1,4 +1,4 @@
-<a href="https://arjun-portfolio-pm.vercel.app"><img src="https://arjun-portfolio-pm.vercel.app/gh/banner.svg" alt="Arjun Dahiya, product manager in Dallas-Fort Worth. Open to PM and AI PM roles." width="100%"></a>
+<a href="https://arjun-portfolio-pm.vercel.app"><img src="https://arjun-portfolio-pm.vercel.app/gh/banner.svg?v=3" alt="Arjun Dahiya, product manager in Dallas-Fort Worth. Open to PM and AI PM roles." width="100%"></a>
 
 <p align="center">
 <a href="https://arjun-portfolio-pm.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Case_studies-16233F?style=for-the-badge" alt="Portfolio"></a>
@@ -9,24 +9,34 @@
 
 I'm a product manager who has worked from the first user interview to the release checklist. At Sports Excitement I was the only PM on a student-facing iOS app, with 12 engineers and 6 QA, and we shipped the closed beta a month early. At TekRiders I helped design offline card payments for ships that lose internet at sea. Now I build AI products around one question: **should a rule, a model or a person handle this piece of work?**
 
-<img src="https://arjun-portfolio-pm.vercel.app/gh/metrics.svg" alt="25% ahead of plan. 8 of 10 beta testers completed document upload. 5,000+ on the waitlist. 99.9% transaction reliability in staged testing." width="100%">
+<img src="https://arjun-portfolio-pm.vercel.app/gh/metrics.svg?v=3" alt="25% ahead of plan. 8 of 10 beta testers completed document upload. 5,000+ on the waitlist. 99.9% transaction reliability in staged testing." width="100%">
+
+<img src="https://arjun-portfolio-pm.vercel.app/gh/divider.svg?v=3" width="100%" alt="">
 
 ## Case studies
 
-Every project has a full write-up on [my portfolio](https://arjun-portfolio-pm.vercel.app/#projects): the research, the decisions I made and what I gave up, the architecture, and the numbers.
+Click any card for the full write-up: the research, the decisions I made and what I gave up, the architecture, and the numbers.
 
-| | Project | What it does | Where it stands |
-| :-: | --- | --- | --- |
-| 01 | **[SPEX onboarding](https://arjun-portfolio-pm.vercel.app/#spex-onboarding)** | Found where onboarding lost people and fixed that one step | Shipped in a closed iOS beta |
-| 02 | **[ApplyIQ](https://arjun-portfolio-pm.vercel.app/#applyiq)** | Scores a resume against a job description with embeddings and suggests rewrites that never invent skills | Prototype, F1 0.81 |
-| 03 | **[InsightLens](https://arjun-portfolio-pm.vercel.app/#insightlens)** | Sorts tickets, reviews and surveys into themes and sends unsure cases to a person | Prototype, 86% on 200 labeled entries |
-| 04 | **[Cost-aware ticket router](https://arjun-portfolio-pm.vercel.app/#ticket-router)** | Sends each support ticket to the cheapest handler that can resolve it | In progress |
-| 05 | **[SignalSync](https://arjun-portfolio-pm.vercel.app/#signalsync)** | Posts a Slack alert when a product metric moves, with what changed, why and where to look | In development |
-| 06 | **[Offline-first field assistant](https://arjun-portfolio-pm.vercel.app/#field-assistant)** | An AI assistant for crews without signal that never overwrites data after sync | Up next |
+<p align="center">
+<a href="https://arjun-portfolio-pm.vercel.app/#spex-onboarding"><img src="https://arjun-portfolio-pm.vercel.app/gh/proj-01.svg?v=3" alt="SPEX onboarding case study" width="49%"></a>
+<a href="https://arjun-portfolio-pm.vercel.app/#applyiq"><img src="https://arjun-portfolio-pm.vercel.app/gh/proj-02.svg?v=3" alt="ApplyIQ case study" width="49%"></a>
+<a href="https://arjun-portfolio-pm.vercel.app/#insightlens"><img src="https://arjun-portfolio-pm.vercel.app/gh/proj-03.svg?v=3" alt="InsightLens case study" width="49%"></a>
+<a href="https://arjun-portfolio-pm.vercel.app/#ticket-router"><img src="https://arjun-portfolio-pm.vercel.app/gh/proj-04.svg?v=3" alt="Cost-aware ticket router case study" width="49%"></a>
+<a href="https://arjun-portfolio-pm.vercel.app/#signalsync"><img src="https://arjun-portfolio-pm.vercel.app/gh/proj-05.svg?v=3" alt="SignalSync case study" width="49%"></a>
+<a href="https://arjun-portfolio-pm.vercel.app/#field-assistant"><img src="https://arjun-portfolio-pm.vercel.app/gh/proj-06.svg?v=3" alt="Offline-first field assistant case study" width="49%"></a>
+</p>
+
+<img src="https://arjun-portfolio-pm.vercel.app/gh/divider.svg?v=3" width="100%" alt="">
+
+## Where I've worked
+
+<img src="https://arjun-portfolio-pm.vercel.app/gh/timeline.svg?v=3" alt="Logisoft 2023: 20% fewer support tickets. TekRiders 2024 to 2025: 99.9% offline payment reliability. SPEX 2025: closed iOS beta 25% early. Now: MBA in Applied AI and building AI products." width="100%">
+
+<img src="https://arjun-portfolio-pm.vercel.app/gh/divider.svg?v=3" width="100%" alt="">
 
 ## How I think about AI products
 
-Most of my current work follows the same pattern. The cheapest reliable option goes first, every decision is logged, and a person gets anything the system isn't sure about.
+The cheapest reliable option goes first, every decision is logged, and a person gets anything the system isn't sure about.
 
 ```mermaid
 flowchart LR
@@ -42,6 +52,8 @@ flowchart LR
 
 Before anything ships I write down the bar it has to clear: accuracy per route, escalation rate, cost per 1,000 requests and p95 latency.
 
+<img src="https://arjun-portfolio-pm.vercel.app/gh/divider.svg?v=3" width="100%" alt="">
+
 ## What people say
 
 > "Arjun is the rare PM who combines strategic thinking with hands on execution. He's data-driven without losing sight of the user, and he communicates in a way that gets engineers, designers, and business stakeholders all moving in the same direction."
@@ -49,6 +61,8 @@ Before anything ships I write down the bar it has to clear: accuracy per route, 
 > **Angel G. Trujillo**, CEO, Sports Excitement, who managed me directly
 
 More recommendations are on [my LinkedIn](https://www.linkedin.com/in/arjundahiya2702/details/recommendations/).
+
+<img src="https://arjun-portfolio-pm.vercel.app/gh/divider.svg?v=3" width="100%" alt="">
 
 ## Toolkit
 
@@ -77,6 +91,4 @@ More recommendations are on [my LinkedIn](https://www.linkedin.com/in/arjundahiy
 
 McKinsey Forward Program · Aspire Leaders Program · Oracle Cloud Infrastructure AI Foundations · Google and Kaggle AI Agents Intensive
 
----
-
-<p align="center"><b>Hiring for a PM or AI PM role?</b> The fastest way to see how I work is the <a href="https://arjun-portfolio-pm.vercel.app">portfolio</a>, and the fastest way to reach me is <a href="mailto:arjundahiya.dahiya@gmail.com">email</a>.</p>
+<a href="mailto:arjundahiya.dahiya@gmail.com"><img src="https://arjun-portfolio-pm.vercel.app/gh/footer.svg?v=3" alt="Thanks for stopping by. Open to PM and AI PM roles in Dallas-Fort Worth." width="100%"></a>
