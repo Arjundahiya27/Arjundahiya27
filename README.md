@@ -1,4 +1,4 @@
-<a href="https://arjun-portfolio-pm.vercel.app"><img src="https://arjun-portfolio-pm.vercel.app/gh/banner.svg?v=5" alt="Arjun Dahiya, product manager in Dallas-Fort Worth. Open to PM and AI PM roles." width="100%"></a>
+<a href="https://arjun-portfolio-pm.vercel.app"><img src="https://arjun-portfolio-pm.vercel.app/gh/banner.svg?v=7" alt="Arjun Dahiya, product manager in Dallas-Fort Worth. Open to PM and AI PM roles." width="100%"></a>
 
 <p align="center">
 <a href="https://arjun-portfolio-pm.vercel.app"><img src="https://img.shields.io/badge/Portfolio-FF5A1F?style=for-the-badge" alt="Portfolio"></a>
@@ -8,24 +8,24 @@
 
 Product manager based in Dallas-Fort Worth. Most recently I was the only PM at Sports Excitement, a pre-launch sports-tech startup, where I led a closed iOS beta with 12 engineers and 6 QA. Before that I was an Associate PM at TekRiders, working on offline card payments for vessels. I'm completing an MBA in Applied AI and building AI products that route work between rules, models and people.
 
-<img src="https://arjun-portfolio-pm.vercel.app/gh/metrics.svg?v=5" alt="25% ahead of plan. 8 of 10 beta testers completed document upload. 5,000+ on the waitlist. 99.9% transaction reliability in staged testing." width="100%">
+<img src="https://arjun-portfolio-pm.vercel.app/gh/metrics.svg?v=7" alt="25% ahead of plan. 8 of 10 beta testers completed document upload. 5,000+ on the waitlist. 99.9% transaction reliability in staged testing." width="100%">
 
 ## Case studies
 
 Full write-ups, including the PRD, roadmap, KPIs, backlog and launch plan for each, are on my portfolio.
 
 <p align="center">
-<a href="https://arjun-portfolio-pm.vercel.app/#spex-onboarding"><img src="https://arjun-portfolio-pm.vercel.app/gh/proj-01.svg?v=5" alt="SPEX onboarding case study" width="49%"></a>
-<a href="https://arjun-portfolio-pm.vercel.app/#applyiq"><img src="https://arjun-portfolio-pm.vercel.app/gh/proj-02.svg?v=5" alt="ApplyIQ case study" width="49%"></a>
-<a href="https://arjun-portfolio-pm.vercel.app/#insightlens"><img src="https://arjun-portfolio-pm.vercel.app/gh/proj-03.svg?v=5" alt="InsightLens case study" width="49%"></a>
-<a href="https://arjun-portfolio-pm.vercel.app/#ticket-router"><img src="https://arjun-portfolio-pm.vercel.app/gh/proj-04.svg?v=5" alt="Cost-aware ticket router case study" width="49%"></a>
-<a href="https://arjun-portfolio-pm.vercel.app/#signalsync"><img src="https://arjun-portfolio-pm.vercel.app/gh/proj-05.svg?v=5" alt="SignalSync case study" width="49%"></a>
-<a href="https://arjun-portfolio-pm.vercel.app/#field-assistant"><img src="https://arjun-portfolio-pm.vercel.app/gh/proj-06.svg?v=5" alt="Offline-first field assistant case study" width="49%"></a>
+<a href="https://arjun-portfolio-pm.vercel.app/#spex-onboarding"><img src="https://arjun-portfolio-pm.vercel.app/gh/proj-01.svg?v=7" alt="SPEX onboarding case study" width="49%"></a>
+<a href="https://arjun-portfolio-pm.vercel.app/#applyiq"><img src="https://arjun-portfolio-pm.vercel.app/gh/proj-02.svg?v=7" alt="ApplyIQ case study" width="49%"></a>
+<a href="https://arjun-portfolio-pm.vercel.app/#insightlens"><img src="https://arjun-portfolio-pm.vercel.app/gh/proj-03.svg?v=7" alt="InsightLens case study" width="49%"></a>
+<a href="https://arjun-portfolio-pm.vercel.app/#ticket-router"><img src="https://arjun-portfolio-pm.vercel.app/gh/proj-04.svg?v=7" alt="Cost-aware ticket router case study" width="49%"></a>
+<a href="https://arjun-portfolio-pm.vercel.app/#signalsync"><img src="https://arjun-portfolio-pm.vercel.app/gh/proj-05.svg?v=7" alt="SignalSync case study" width="49%"></a>
+<a href="https://arjun-portfolio-pm.vercel.app/#field-assistant"><img src="https://arjun-portfolio-pm.vercel.app/gh/proj-06.svg?v=7" alt="Offline-first field assistant case study" width="49%"></a>
 </p>
 
 ## Experience
 
-<img src="https://arjun-portfolio-pm.vercel.app/gh/timeline.svg?v=5" alt="Logisoft 2023: 20% fewer support tickets. TekRiders 2024 to 2025: 99.9% reliability in staged testing. SPEX 2025: closed iOS beta 25% early. Now: MBA in Applied AI, expected March 2027." width="100%">
+<img src="https://arjun-portfolio-pm.vercel.app/gh/timeline.svg?v=7" alt="Logisoft 2023: 20% fewer support tickets. TekRiders 2024 to 2025: 99.9% reliability in staged testing. SPEX 2025: closed iOS beta 25% early. Now: MBA in Applied AI, expected March 2027." width="100%">
 
 ## How I design AI products
 
@@ -68,4 +68,4 @@ More on [LinkedIn](https://www.linkedin.com/in/arjundahiya2702/details/recommend
 **M.S., Project Management**, St. Francis College, Brooklyn<br>
 **B.Tech, Biomedical Engineering (AI and ML)**, DCRUST
 
-<a href="mailto:arjundahiya.dahiya@gmail.com"><img src="https://arjun-portfolio-pm.vercel.app/gh/footer.svg?v=5" alt="Open to PM and AI PM roles. arjundahiya.dahiya@gmail.com" width="100%"></a>
+<a href="mailto:arjundahiya.dahiya@gmail.com"><img src="https://arjun-portfolio-pm.vercel.app/gh/footer.svg?v=7" alt="Open to PM and AI PM roles. arjundahiya.dahiya@gmail.com" width="100%"></a>
